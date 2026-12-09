@@ -1,7 +1,7 @@
 (defsystem "terminal-protocol"
   :version "0.2.0"
   :description "CLOS headless terminal-emulator protocol for cl-stack (feed octets, frames, input encoding, host effects)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ()
   :serial t
